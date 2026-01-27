@@ -9,7 +9,6 @@
 
 **🎯 Target:** Warung, toko kelontong, usaha makanan, dan UMKM tradisional Indonesia
 **⚡ Quick Start:** Kirim "Pemasukan 100000" ke bot WhatsApp untuk coba langsung
-**🚀 Demo:** [Link Live Demo] (bisa ditambahkan setelah deploy)
 
 ---
 
